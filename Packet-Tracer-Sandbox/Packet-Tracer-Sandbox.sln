@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Packet-Tracer-Sandbox", "Packet-Tracer-Sandbox\Packet-Tracer-Sandbox.vcxproj", "{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}.Debug|x64.ActiveCfg = Debug|x64
+		{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}.Debug|x64.Build.0 = Debug|x64
+		{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}.Debug|x86.ActiveCfg = Debug|Win32
+		{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}.Debug|x86.Build.0 = Debug|Win32
+		{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}.Release|x64.ActiveCfg = Release|x64
+		{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}.Release|x64.Build.0 = Release|x64
+		{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}.Release|x86.ActiveCfg = Release|Win32
+		{3A4DF4A4-D3E5-4747-8A65-DAF671D66D6E}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5FA91D0E-E53B-4F0E-B57B-2A621F419A4E}
+	EndGlobalSection
+EndGlobal

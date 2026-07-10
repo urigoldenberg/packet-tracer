@@ -1,0 +1,42 @@
+﻿  Packet-Tracer.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\type_traits(1706,98): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file 'Packet-Tracer.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\type_traits(1706,98):
+      the template instantiation context (the oldest one first) is
+          C:\Users\User\source\repos\Packet-Tracer-Sandbox\Packet-Tracer-Sandbox\Packet-Tracer.cpp(31,24):
+          see reference to function template instantiation 'std::thread::thread<int(__cdecl &)(pcap_t *,int,pcap_handler,u_char *),pcap_t*&,__int64,void(__cdecl &)(u_char *,const pcap_pkthdr *,const u_char *),u_char*,0>(_Fn,pcap_t *&,__int64 &&,void (__cdecl &)(u_char *,const pcap_pkthdr *,const u_char *),u_char *&&)' being compiled
+          with
+          [
+              _Fn=int (__cdecl &)(pcap_t *,int,pcap_handler,u_char *)
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\thread(93,9):
+          see reference to function template instantiation 'void std::thread::_Start<int(__cdecl &)(pcap_t *,int,pcap_handler,u_char *),pcap_t*&,_Ty,void(__cdecl &)(u_char *,const pcap_pkthdr *,const u_char *),unsigned char*>(_Fn,pcap_t *&,_Ty &&,void (__cdecl &)(u_char *,const pcap_pkthdr *,const u_char *),unsigned char *&&)' being compiled
+          with
+          [
+              _Ty=__int64,
+              _Fn=int (__cdecl &)(pcap_t *,int,pcap_handler,u_char *)
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\thread(76,40):
+          see reference to function template instantiation 'unsigned int (__cdecl *std::thread::_Get_invoke<std::thread::_Start::_Tuple,0,1,2,3,4>(std::integer_sequence<size_t,0,1,2,3,4>) noexcept)(void *) noexcept' being compiled
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\thread(67,17):
+          see reference to function template instantiation 'unsigned int std::thread::_Invoke<std::thread::_Start::_Tuple,0,1,2,3,4>(void *) noexcept' being compiled
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\thread(60,14):
+          see reference to function template instantiation 'int std::invoke<int(__cdecl *)(pcap_t *,int,pcap_handler,u_char *),pcap_t*,__int64,void(__cdecl *)(u_char *,const pcap_pkthdr *,const u_char *),u_char*>(_Callable &&,_Ty1 &&,__int64 &&,void (__cdecl *&&)(u_char *,const pcap_pkthdr *,const u_char *),u_char *&&) noexcept' being compiled
+          with
+          [
+              _Callable=int (__cdecl *)(pcap_t *,int,pcap_handler,u_char *),
+              _Ty1=pcap_t *
+          ]
+  
+  Packet.cpp
+C:\Users\User\source\repos\Packet-Tracer-Sandbox\Packet-Tracer-Sandbox\Packet.cpp(13,20): warning C4267: 'initializing': conversion from 'size_t' to 'uint32_t', possible loss of data
+C:\Users\User\source\repos\Packet-Tracer-Sandbox\Packet-Tracer-Sandbox\Packet.cpp(20,48): warning C4267: '=': conversion from 'size_t' to 'uint32_t', possible loss of data
+C:\Users\User\source\repos\Packet-Tracer-Sandbox\Packet-Tracer-Sandbox\Packet.cpp(27,49): warning C4267: '=': conversion from 'size_t' to 'uint32_t', possible loss of data
+C:\Users\User\source\repos\Packet-Tracer-Sandbox\Packet-Tracer-Sandbox\Packet.cpp(34,49): warning C4267: '=': conversion from 'size_t' to 'uint32_t', possible loss of data
+C:\Users\User\source\repos\Packet-Tracer-Sandbox\Packet-Tracer-Sandbox\Packet.cpp(46,48): warning C4267: '=': conversion from 'size_t' to 'uint32_t', possible loss of data
+  P_arp.cpp
+  P_arp.h
+  Session.cpp
+  Generating Code...
+x64\Debug\P_arp.obj : warning LNK4042: object specified more than once; extras ignored
+  Packet-Tracer-Sandbox.vcxproj -> C:\Users\User\source\repos\Packet-Tracer-Sandbox\x64\Debug\Packet-Tracer-Sandbox.exe
